@@ -753,5 +753,3 @@ components:
             - Scheduled
             - Triggered
           example: "Scheduled"
-        executionDetails:
-          $ref: "#/components/schemas/executionStatusResponse"
